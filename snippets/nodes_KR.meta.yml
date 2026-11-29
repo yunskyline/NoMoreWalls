@@ -2,7 +2,7 @@ proxies:
 - name: 🇰🇷KR-🚀@VPNine1
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 3.38.208.216
+  server: 3.38.117.53
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
@@ -26,3 +26,8 @@ proxies:
   port: 8388
   server: 211.233.33.228
   type: ss
+- name: 🇰🇷KR_1|4.1MB/s
+  port: 1080
+  server: 59.11.209.162
+  skip-cert-verify: true
+  type: socks5
