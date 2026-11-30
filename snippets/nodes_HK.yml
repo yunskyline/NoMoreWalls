@@ -5,15 +5,24 @@ proxies:
   port: 28014
   server: waic.pro.main.sys-metric-report.com
   type: ss
-- cipher: aes-256-gcm
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
-  port: 8388
-  server: 209.248.57.105
-  type: ss
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #1'
+  name: '🇭🇰 香港 | HKG #3'
   network: ws
   port: 23026
   server: 47.244.120.197
