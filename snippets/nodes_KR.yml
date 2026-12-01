@@ -9,6 +9,6 @@ proxies:
   name: '🇰🇷 韩国 | KOR #2'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 43.202.59.216
+  server: 43.202.37.145
   type: ss
   udp: true
