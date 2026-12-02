@@ -7,50 +7,23 @@ proxies:
   sni: 03e488t.es9.h1clayd.click
   tls: false
   type: hysteria2
-- name: 🇩🇪234386 | ⚡️Telegram = t.me/L...
-  password: 2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f
-  port: 443
-  server: 144.31.148.87
-  skip-cert-verify: true
-  sni: replay.wwwinternetvideo.click
-  tls: false
-  type: hysteria2
-- name: 🇩🇪DE-🚀@VPNine1
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  port: 443
-  server: 94.249.225.71
-  skip-cert-verify: true
-  sni: nl2.nuvoryxdata.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: Arma2ra
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: grpc
-  port: 8450
-  server: 77.90.25.145
-  servername: arma2ra.ru
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
   tls: true
   type: vless
-  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  network: ws
-  port: 2052
-  server: 185.16.110.62
-  tls: false
-  type: vless
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
-  ws-opts:
-    headers:
-      Host: cd90.u8o.lol
-    path: /?ed=2052
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: glush.de5.v1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   network: grpc
   port: 443
   server: 72.56.238.135
@@ -61,7 +34,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   network: ws
   port: 443
   server: mintleaf.moltex.click
@@ -102,16 +75,22 @@ proxies:
       Host: foliose.merlano.monster
     path: /api/de2/stream
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🏳[www.v2nodes.com] ss- #4'
+  name: 🏳[www.v2nodes.com] ss-
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.128.109
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.170.95
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.171.1
+  server: 47.254.149.216
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
@@ -119,15 +98,14 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- auth: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  name: 🇩🇪DE_1|1.8MB/s
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+- name: US_speednode_0027
   port: 443
-  server: 13.143.133.204
+  server: 172.64.69.89
   skip-cert-verify: true
-  sni: node.unlocknet.store
-  type: hysteria2
-- name: 🇩🇪DE_2|1.2MB/s
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_2|2.8MB/s
   password: 'null'
   port: 443
   server: 172.64.68.89
@@ -135,70 +113,13 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #2'
-  network: xhttp
-  port: 443
-  server: prairie.moltex.click
-  servername: alderpond.moltex.click
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 02bec13d-8897-4d17-a383-cb5e34fd9a4f
-  xhttp-opts:
-    host: prairie.moltex.click
-    mode: auto
-    path: /api/de2/sync
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #4'
-  network: xhttp
-  port: 443
-  server: 196.240.5.19
-  servername: 2f5905da.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f5905da-c72a-437e-833b-39d21d0b153a
-  xhttp-opts:
-    mode: auto
-    path: /
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 443
-  server: 196.240.4.19
-  servername: ef99acd0.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-  xhttp-opts:
-    mode: auto
-    path: /
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #7'
-  network: xhttp
-  port: 443
-  server: willowbank.moltex.click
-  servername: daylily.moltex.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 02bec13d-8897-4d17-a383-cb5e34fd9a4f
-  xhttp-opts:
-    host: willowbank.moltex.click
-    mode: auto
-    path: /api/de2/sync
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -207,3 +128,42 @@ proxies:
   tls: true
   type: http
   udp: true
+- client-fingerprint: edge
+  encryption: none
+  name: 🇩🇪DE_5|1.4MB/s
+  network: xhttp
+  port: 2083
+  server: 141.133.207.67
+  servername: 141-133-207-67.sslip.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  xhttp-opts:
+    mode: auto
+    path: /transport/xhttp
+  xudp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪 德国 | DEU
+  network: grpc
+  port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #1'
+  network: grpc
+  port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c

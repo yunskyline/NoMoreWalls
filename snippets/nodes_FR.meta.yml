@@ -1,12 +1,4 @@
 proxies:
-- name: 🇫🇷234430 | ⚡️Telegram = t.me/L...
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -34,7 +26,7 @@ proxies:
     headers:
       Host: 138.124.70.41
     path: /vless
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #5'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -56,51 +48,14 @@ proxies:
   name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.110
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.22
   type: ss
-- client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #1'
-  network: xhttp
-  port: 443
-  server: 45.67.215.204
-  servername: mama1472.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  xhttp-opts:
-    host: mama1472.baklajann.ru
-    mode: auto
-    path: /
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #2'
-  network: xhttp
-  port: 443
-  server: 186.246.8.13
-  servername: wnl.bootless.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
-  xhttp-opts:
-    host: wnl.bootless.ru
-    mode: auto
-    path: /api/v2/stream
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

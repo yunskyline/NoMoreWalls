@@ -1,39 +1,31 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1624...
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  port: 28014
-  server: waic.pro.main.sys-metric-report.com
-  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK_1|4.1MB/s
+  name: '🇭🇰 香港 | HKG #1'
   network: ws
-  port: 16622
-  server: m.cnmjin.net
-  skip-cert-verify: false
+  port: 23026
+  server: 47.244.120.197
+  skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   ws-opts:
     headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-    path: /
-  xudp: true
-- name: '🇭🇰 香港 | HKG #1'
-  password: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
-  port: 443
-  server: us3.78b6f218-a566-9905-b660-cd30c9ea0e03.c97248df.the-best-airport.com
+      Host: 47.244.120.197
+    path: /arki
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #3'
+  network: ws
+  port: 14455
+  server: 187.54.52.254
   skip-cert-verify: true
-  sni: update.microsoft.com
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
-- name: '🇭🇰 香港 | HKG #3'
-  password: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
-  port: 443
-  server: us4.78b6f218-a566-9905-b660-cd30c9ea0e03.c6ee644a.the-best-airport.com
-  skip-cert-verify: true
-  sni: update.microsoft.com
-  type: trojan
-  udp: true
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  ws-opts:
+    path: /vm
