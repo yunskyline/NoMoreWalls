@@ -5,3 +5,22 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 9
+  port: 5382
+  server: dashboard.abdshop.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #9'
+  network: tcp
+  port: 5382
+  server: dashboard.abdshop.top
+  tls: false
+  type: vmess
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b

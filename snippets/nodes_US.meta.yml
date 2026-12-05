@@ -7,19 +7,30 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- client-fingerprint: firefox
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #5'
+- client-fingerprint: random
+  name: 🇺🇸[www.v2nodes.com] vless-US-1...
   network: ws
   port: 443
-  server: 146.75.117.242
-  servername: barbered-mattocks.video-streams.org
+  server: 144.34.171.49
+  servername: vpn.pokertool.site
   tls: true
   type: vless
-  uuid: c9c52e8d-1866-4dee-8f54-fa8c625c3ac1
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
   ws-opts:
     headers:
-      Host: barbered-mattocks.video-streams.org
-    path: /ws
+      Host: vpn.pokertool.site
+    path: /ws-70a22f9c78d4cfa9
+- client-fingerprint: chrome
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  network: tcp
+  port: 443
+  server: 199.102.217.41
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+  ws-opts:
+    path: /
 - cipher: chacha20-ietf-poly1305
   name: 🇺🇸[www.v2nodes.com] ss-US-1620...
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
@@ -27,320 +38,149 @@ proxies:
   server: 23.230.52.119
   type: ss
 - cipher: aes-256-gcm
+  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.152.38
+  type: ss
+- cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.128.66.32
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1539...
-  password: faBAoD54k87UJG7
-  port: 2375
-  server: 15.204.247.124
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸[www.v2nodes.com] ss-US-1612...
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  port: 28960
+  server: 138.197.89.234
   type: ss
-- down: ''
-  fingerprint: ''
-  name: 🇺🇸US_1|3.5MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 367513f0
-  port: 10696
-  server: 142.249.78.7
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: us1.fastline0927.com
+  tls: false
   type: hysteria2
-  up: ''
-- name: 🇺🇸US_2|2.8MB/s
-  password: 16955d72-1794-11f0-a035-f23c95b6f51d
-  port: 443
-  server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 16955d72-1794-11f0-a035-f23c95b6f51d
+  udp: true
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA
-  network: grpc
+  client-fingerprint: firefox
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
   port: 443
-  server: zzz.66-02.kdns.fr
-  servername: zzz.66-02.kdns.fr
+  server: 188.225.25.35
+  servername: ruru.formulacloud.top
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  uuid: 778ffef3-33ca-459f-90f7-c991efdb7f7d
+  xhttp-opts:
+    host: ruru.formulacloud.top
+    mode: auto
+    path: /abc-lte-xhttp
 - alpn:
   - h2
-  - http/1.1
   client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 2
-  network: grpc
+  name: '🇷🇺 俄罗斯 | RUS #2'
+  network: xhttp
   port: 443
-  server: 4.66-02.kdns.fr
-  servername: 4.66-02.kdns.fr
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 4
-  network: grpc
-  port: 443
-  server: qq.66-02.kdns.fr
-  servername: qq.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 5
-  network: grpc
-  port: 443
-  server: aaaaaaa.66-02.kdns.fr
-  servername: aaaaaaa.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 6
-  network: grpc
-  port: 443
-  server: zzzzzzzz.66-02.kdns.fr
-  servername: zzzzzzzz.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 7
-  network: grpc
-  port: 443
-  server: z.66-02.kdns.fr
-  servername: z.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #1'
   network: ws
   port: 443
-  server: 3.66-02.kdns.fr
-  servername: 3.66-02.kdns.fr
+  server: ghosts-spasm.quick-cdn.net
+  servername: ghosts-spasm.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: b7eb28c2-9bd0-4c53-859c-dc0646288b8c
+  ws-opts:
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #3'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #5'
+  network: ws
+  port: 443
+  server: qqqqqqq.33-02.kdns.fr
+  servername: qqqqqqq.33-02.kdns.fr
   tls: true
   type: vless
   udp: true
   uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
   ws-opts:
     headers:
-      Host: 3.66-02.kdns.fr
-    path: /75ORQgNr6jZIslIsSj
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 9
-  network: grpc
-  port: 443
-  server: 0.66-02.kdns.fr
-  servername: 0.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 10
-  network: grpc
-  port: 443
-  server: q.66-02.kdns.fr
-  servername: q.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 11
-  network: grpc
-  port: 443
-  server: a.66-02.kdns.fr
-  servername: a.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #1'
-  network: grpc
-  port: 443
-  server: zzz.66-02.kdns.fr
-  servername: zzz.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #2'
-  network: grpc
-  port: 443
-  server: 4.66-02.kdns.fr
-  servername: 4.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #4'
-  network: grpc
-  port: 443
-  server: qq.66-02.kdns.fr
-  servername: qq.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #5'
-  network: grpc
-  port: 443
-  server: aaaaaaa.66-02.kdns.fr
-  servername: aaaaaaa.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
+      Host: qqqqqqq.33-02.kdns.fr
+    path: /WszDPCAg5aSGUcUART0iRzqa
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
   name: '🇺🇸 美国 | USA #6'
-  network: grpc
-  port: 443
-  server: zzzzzzzz.66-02.kdns.fr
-  servername: zzzzzzzz.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #7'
-  network: grpc
-  port: 443
-  server: z.66-02.kdns.fr
-  servername: z.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #9'
-  network: grpc
-  port: 443
-  server: 0.66-02.kdns.fr
-  servername: 0.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #10'
-  network: grpc
-  port: 443
-  server: q.66-02.kdns.fr
-  servername: q.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #11'
-  network: grpc
-  port: 443
-  server: a.66-02.kdns.fr
-  servername: a.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
