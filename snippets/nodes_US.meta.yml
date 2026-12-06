@@ -8,7 +8,7 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: random
-  name: 🇺🇸[www.v2nodes.com] vless-US-1...
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
   network: ws
   port: 443
   server: 144.34.171.49
@@ -21,13 +21,14 @@ proxies:
       Host: vpn.pokertool.site
     path: /ws-70a22f9c78d4cfa9
 - client-fingerprint: chrome
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  name: '🇺🇸 美国 | USA #10'
   network: tcp
   port: 443
   server: 199.102.217.41
   servername: www.microsoft.com
   tls: true
   type: vless
+  udp: true
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
@@ -37,61 +38,90 @@ proxies:
   port: 42878
   server: 23.230.52.119
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸[www.v2nodes.com] ss-US-1612...
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  type: ss
-- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
-  name: 美国|@ripaojiedian
-  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+- name: 🇺🇸[www.v2nodes.com] trojan-US-...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 143.203.81.124
+  server: 172.86.126.128
   skip-cert-verify: true
-  sni: us1.fastline0927.com
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  name: 美国2|@ripaojiedian
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  port: 443
+  server: ra1.us.fastinterbf.com
+  skip-cert-verify: true
+  sni: ra1.us.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  network: xhttp
+- name: 🇺🇸US_1|2.0MB/s
   port: 443
-  server: 188.225.25.35
-  servername: ruru.formulacloud.top
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  name: 🇺🇸US_2|2.7MB/s
+  network: ws
+  port: 8443
+  server: 104.19.52.70
+  servername: edge-fef90023.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 778ffef3-33ca-459f-90f7-c991efdb7f7d
-  xhttp-opts:
-    host: ruru.formulacloud.top
-    mode: auto
-    path: /abc-lte-xhttp
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  ws-opts:
+    headers:
+      Host: edge-fef90023.pages.dev
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.3
+        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /
+  xudp: true
+- encryption: none
+  name: 🇺🇸US_3|1021KB/s
+  network: ws
+  port: 2052
+  server: 45.131.209.239
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-2f2dd630eb13
+  ws-opts:
+    headers:
+      Host: 49zbw8e1u7ps.samanlolom3.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/55.0.2883.87 Safari/537.36
+    path: /stream/PANEL_ZEUS/2f2dd630eb13
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_5|4.7MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 50246
+  server: 108.181.17.92
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  up: ''
+- name: 🇺🇸US_6|2.9MB/s
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇷🇺 俄罗斯 | RUS #2'
+  name: '🇷🇺 俄罗斯 | RUS #1'
   network: xhttp
   port: 443
   server: ru1.meowcat.me
@@ -104,78 +134,16 @@ proxies:
     host: ru1.meowcat.me
     mode: auto
     path: /3d1dff6cb6b2
-- client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
   name: '🇺🇸 美国 | USA #1'
-  network: ws
-  port: 443
-  server: ghosts-spasm.quick-cdn.net
-  servername: ghosts-spasm.quick-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: b7eb28c2-9bd0-4c53-859c-dc0646288b8c
-  ws-opts:
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #2'
-  network: ws
-  port: 443
-  server: 204.12.225.226
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #3'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #5'
-  network: ws
-  port: 443
-  server: qqqqqqq.33-02.kdns.fr
-  servername: qqqqqqq.33-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  ws-opts:
-    headers:
-      Host: qqqqqqq.33-02.kdns.fr
-    path: /WszDPCAg5aSGUcUART0iRzqa
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #6'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -184,3 +152,300 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 3
+  network: grpc
+  port: 443
+  server: u.1126-4.kdns.fr
+  servername: u.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 2083
+  server: 104.21.87.20
+  servername: cdn.crackerbinam.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  ws-opts:
+    headers:
+      Host: cdn.crackerbinam.org
+    path: /connect-a7b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 7
+  network: grpc
+  port: 443
+  server: kkkkk.1126-4.kdns.fr
+  servername: kkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 8
+  network: grpc
+  port: 443
+  server: kkkkkk.1126-4.kdns.fr
+  servername: kkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 9
+  network: grpc
+  port: 443
+  server: kkkk.1126-4.kdns.fr
+  servername: kkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- name: 🇺🇸 美国 | USA 11
+  password: 2f21df75-07dd-4205-a040-d2a56fe82be2
+  port: 443
+  server: signal.lovehk.xyz
+  skip-cert-verify: true
+  sni: signal.lovehk.xyz
+  type: anytls
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #11'
+  network: xhttp
+  port: 443
+  server: ooo.000-3.kdns.fr
+  servername: ooo.000-3.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  xhttp-opts:
+    host: ooo.000-3.kdns.fr
+    mode: auto
+    path: /QXmGxE0L5EiNTZSLayF79ecS
+- name: 🇺🇸 美国 | USA 13
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- cipher: aes-256-cfb
+  name: '🇺🇸 美国 | USA #12'
+  password: amazonskr05
+  port: 443
+  server: 43.110.53.59
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 15
+  network: grpc
+  port: 443
+  server: kkkkkkk.1126-4.kdns.fr
+  servername: kkkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 16
+  network: grpc
+  port: 443
+  server: uuuuu.1126-4.kdns.fr
+  servername: uuuuu.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #15'
+  network: xhttp
+  port: 443
+  server: cccc.88-02.kdns.fr
+  servername: cccc.88-02.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  xhttp-opts:
+    host: cccc.88-02.kdns.fr
+    mode: auto
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #16'
+  network: ws
+  port: 2083
+  server: cdn.crackerbinam.org
+  servername: cdn.crackerbinam.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  ws-opts:
+    headers:
+      Host: cdn.crackerbinam.org
+    path: /connect-a7b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 20
+  network: grpc
+  port: 443
+  server: kk.1126-4.kdns.fr
+  servername: kk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #3'
+  network: grpc
+  port: 443
+  server: u.1126-4.kdns.fr
+  servername: u.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #7'
+  network: grpc
+  port: 443
+  server: kkkkk.1126-4.kdns.fr
+  servername: kkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #8'
+  network: grpc
+  port: 443
+  server: kkkkkk.1126-4.kdns.fr
+  servername: kkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #9'
+  network: grpc
+  port: 443
+  server: kkkk.1126-4.kdns.fr
+  servername: kkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #13'
+  network: grpc
+  port: 443
+  server: kkkkkkk.1126-4.kdns.fr
+  servername: kkkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #14'
+  network: grpc
+  port: 443
+  server: uuuuu.1126-4.kdns.fr
+  servername: uuuuu.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #18'
+  network: grpc
+  port: 443
+  server: kk.1126-4.kdns.fr
+  servername: kk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde

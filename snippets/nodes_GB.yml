@@ -47,3 +47,32 @@ proxies:
   port: 443
   server: 141.98.101.178
   type: ss
+- name: 🇬🇧[www.v2nodes.com] trojan-GB-...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 77.239.98.161
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- alpn:
+  - h2
+  name: 🇬🇧 英国 | GBR
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: true
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- name: '🇬🇧 英国 | GBR #1'
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: true
+  sni: 159.194.246.98
+  type: trojan

@@ -14,13 +14,13 @@ proxies:
   port: 8388
   server: 211.233.33.228
   type: ss
-- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: 韩国2|@ripaojiedian
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+- auth: N9kW-AdFjlHU9gmKKqGa0bxN
+  name: '🇰🇷 韩国 | KOR #3'
+  password: N9kW-AdFjlHU9gmKKqGa0bxN
   port: 443
-  server: kd1.kr.fastline0927.com
+  server: se1.kr.fastline0927.com
   skip-cert-verify: true
-  sni: kd1.kr.fastline0927.com
+  sni: se1.kr.fastline0927.com
   tls: false
   type: hysteria2
   udp: true
@@ -29,8 +29,20 @@ proxies:
   name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 13.124.59.246
+  server: 13.124.183.181
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '🇰🇷 韩国 | KOR #2'
+  network: ws
+  port: 23620
+  server: 161.118.136.62
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    path: /

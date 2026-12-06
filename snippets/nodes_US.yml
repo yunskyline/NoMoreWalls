@@ -5,44 +5,18 @@ proxies:
   port: 42878
   server: 23.230.52.119
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸[www.v2nodes.com] ss-US-1612...
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #2'
+- name: 🇺🇸[www.v2nodes.com] trojan-US-...
   network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 204.12.225.226
+  server: 172.86.126.128
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
   ws-opts:
     headers:
-      Host: avgobeat.org
-    path: /linkvws
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - alterId: 0
   cipher: auto
   http-opts:
@@ -52,25 +26,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #3'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #6'
+  name: '🇺🇸 美国 | USA #1'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -79,3 +35,10 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- cipher: aes-256-cfb
+  name: '🇺🇸 美国 | USA #12'
+  password: amazonskr05
+  port: 443
+  server: 43.110.53.59
+  type: ss
+  udp: true
