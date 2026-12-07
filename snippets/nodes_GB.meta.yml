@@ -66,6 +66,36 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
+- name: 🇬🇧 英国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: gb002.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: 🇬🇧 英国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: gb011.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: gb011.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: '🇬🇧 英国 | GBR #1'
+  network: ws
+  port: 443
+  server: 194.147.173.117
+  servername: uk1.connectsuite.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    headers:
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31
@@ -73,20 +103,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn:
-  - h2
-  name: 🇬🇧 英国 | GBR
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- name: '🇬🇧 英国 | GBR #1'
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan
