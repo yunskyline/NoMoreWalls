@@ -1,15 +1,20 @@
 proxies:
-- name: 'Channel : @Daily_Configs'
-  obfs: salamander
-  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
-  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
-  port: 8444
-  server: 82.27.2.201
-  sni: n-eu-oidh.amberfieldtech.com
-  tls: false
-  type: hysteria2
-- client-fingerprint: chrome
+- alpn:
+  - http/1.1
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: ws
+  port: 443
+  server: 18.173.205.64
+  servername: d2xs59pu74epaq.cloudfront.net
+  tls: true
+  type: vless
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
+  ws-opts:
+    headers:
+      Host: d2xs59pu74epaq.cloudfront.net
+    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome
+- client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   network: ws
   port: 443
   server: 164.92.228.56
@@ -24,7 +29,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -35,7 +40,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -46,7 +51,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -54,12 +59,36 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
+  network: ws
+  port: 2096
+  server: 104.18.40.114
+  servername: iok990.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
+  network: tcp
+  port: 443
+  server: 216.106.187.170
+  servername: kuruish.org
+  tls: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    path: /
 - name: 🇩🇪[www.v2nodes.com] vless-DE-6...
   network: ws
   port: 80
@@ -72,10 +101,40 @@ proxies:
       Host: ov-germany1.09vpn.com
     path: /vless/
 - cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.247.235.173
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.75.87.213
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.245.102.218
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.88
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1591...
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.186.144
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
@@ -83,46 +142,12 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-4959...
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.128.109
-  type: ss
 - name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   sni: hk.catxstar.com
   type: trojan
-- name: 🇩🇪 德国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_1|2.2MB/s
-  network: ws
-  port: 443
-  server: 18.173.205.64
-  servername: d2xs59pu74epaq.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2xs59pu74epaq.cloudfront.net
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-  xudp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -130,65 +155,66 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_3|1.4MB/s
+- name: 🇩🇪DE_2|1.5MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #3'
-  network: ws
+- auth: 2tGvJsF7BayQpvr071fYtIYo
+  name: '🇩🇪 德国 | DEU #1'
+  password: 2tGvJsF7BayQpvr071fYtIYo
   port: 443
-  server: saas.sin.fan
-  servername: v1n6.11676767.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n6.11676767.xyz
-    path: /documents/document/ad
-- client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8010
-  server: 31.76.30.253
-  servername: fi2.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi2.detectivegame.world
-    mode: auto
-    path: /xh
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
-  port: 443
-  server: static.9.212.245.188.clients.your-server.de
-  servername: static.9.212.245.188.clients.your-server.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: 02232470-5937-4c7c-afc9-b028fd4f5f2d
-  ws-opts:
-    headers:
-      Host: static.9.212.245.188.clients.your-server.de
-    path: /
-- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 48544
-  server: 91.98.97.161
+  server: starlink-fde3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
   tls: false
-  type: vless
-  udp: true
-  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
-  ws-opts:
-    path: /
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇩🇪 德国 | DEU #2'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-fde1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: H0HtGAr01NqMADjEdV3NZg0k
+  name: '🇩🇪 德国 | DEU #3'
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-fde3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: '🇩🇪 德国 | DEU #4'
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fde1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: '🇩🇪 德国 | DEU #5'
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-fde3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: y_iguPbmt1aEvbZFSjVbv17k
+  name: '🇩🇪 德国 | DEU #6'
+  password: y_iguPbmt1aEvbZFSjVbv17k
+  port: 443
+  server: starlink-fde3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443

@@ -17,3 +17,39 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
+- name: 🇨🇭CH_2|2.3MB/s|K001-260618
+  port: 9443
+  server: 149.88.27.33
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: '🇨🇭 瑞士 | CHE #1'
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-fch.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: OcxQQbblgRmqwNzMVxFhGs7Q
+  name: '🇨🇭 瑞士 | CHE #2'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-fch.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: '🇨🇭 瑞士 | CHE #3'
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-fch.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
