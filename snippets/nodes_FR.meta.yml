@@ -1,5 +1,5 @@
 proxies:
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -11,12 +11,12 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -27,13 +27,13 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
@@ -41,42 +41,30 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- auth: V_PzBLuAVI339iLj3pn7Opbd
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 3fa1cdac1830d911
+  name: 🇫🇷 法国 | FRA
+  network: grpc
+  port: 443
+  server: 222.167.237.236
+  servername: tansy-crest.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
   name: '🇫🇷 法国 | FRA #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
+  network: grpc
   port: 443
-  server: starlink-ffr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: d91XKJU2awhSJj-b67lPDD5I
-  name: '🇫🇷 法国 | FRA #2'
-  password: d91XKJU2awhSJj-b67lPDD5I
-  port: 443
-  server: starlink-ffr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇫🇷 法国 | FRA #3'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-ffr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇫🇷 法国 | FRA #4'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-ffr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
+  server: 222.167.237.236
+  servername: tansy-crest.cdn.cachefleet.com
+  tls: true
+  type: vless
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

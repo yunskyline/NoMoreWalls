@@ -1,5 +1,11 @@
 proxies:
 - cipher: aes-256-gcm
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
+  type: ss
+- cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1616...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -7,12 +13,6 @@ proxies:
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.251
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.104
@@ -26,30 +26,31 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: grpc
+  name: 🇨🇭 瑞士 | CHE
+  network: grpc
+  port: 3280
+  server: ch1-6k9.wcloud.su
+  servername: ch1-6k9.wcloud.su
+  tls: true
+  type: vless
+  udp: true
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
   name: '🇨🇭 瑞士 | CHE #1'
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇨🇭 瑞士 | CHE #2'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: CG-LPMl3zidAEVb2mib0SPkW
-  name: '🇨🇭 瑞士 | CHE #3'
-  password: CG-LPMl3zidAEVb2mib0SPkW
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
+  network: grpc
+  port: 3280
+  server: ch1-6k9.wcloud.su
+  servername: ch1-6k9.wcloud.su
+  tls: true
+  type: vless
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad

@@ -34,29 +34,23 @@ proxies:
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
-- name: '🇺🇸[www.v2nodes.com] vless-US-1... #4'
-  network: ws
-  port: 30016
-  server: uspanel.unixzone.us
-  servername: uspanel.unixzone.us
-  tls: false
-  type: vless
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-  ws-opts:
-    headers:
-      Host: uspanel.unixzone.us
-    path: /usserver
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸[www.v2nodes.com] ss-US-1620...
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: 23.230.52.119
+  type: ss
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1616...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.107.188
+  server: 149.40.57.134
   type: ss
 - cipher: aes-256-gcm
   name: '🇺🇸[www.v2nodes.com] ss-US-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.150.152.38
+  server: 38.91.107.188
   type: ss
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1615...
@@ -65,231 +59,167 @@ proxies:
   server: 137.184.89.151
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
+  name: 🇺🇸[www.v2nodes.com] ss-US-1539...
+  password: faBAoD54k87UJG7
+  port: 2375
+  server: 15.204.247.124
   type: ss
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇺🇸 美国 | USA #1'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-fus10.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: '🇺🇸 美国 | USA #2'
+  name: '🇺🇸 美国 | USA #1'
   network: xhttp
   port: 443
-  server: d3.fu-2.ccwu.cc
-  servername: d3.fu-2.ccwu.cc
+  server: h0.xxd-6.ccwu.cc
+  servername: h0.xxd-6.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: 64911c54-3cac-42ba-9b7d-9627941790d6
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
   xhttp-opts:
-    host: d3.fu-2.ccwu.cc
+    host: h0.xxd-6.ccwu.cc
     mode: auto
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-- auth: d91XKJU2awhSJj-b67lPDD5I
-  name: '🇺🇸 美国 | USA #3'
-  password: d91XKJU2awhSJj-b67lPDD5I
-  port: 443
-  server: starlink-fus6.6send.com
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 2
+  port: 20022
+  protocol: udp
+  server: 137.175.82.41
   skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: '🇺🇸 美国 | USA #4'
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-fus9.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: MxVP5vREzh_ugO-cdR8F7udW
-  name: '🇺🇸 美国 | USA #5'
-  password: MxVP5vREzh_ugO-cdR8F7udW
-  port: 443
-  server: starlink-fus3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
-  name: '🇺🇸 美国 | USA #6'
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-fus8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: ya-5J_WiHKymL-bowVHNsEvs
-  name: '🇺🇸 美国 | USA #7'
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  port: 443
-  server: starlink-fus2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- name: 🇺🇸 美国 | USA 8
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
+  sni: bing.com
+  type: hysteria
   udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 3
+  port: 20022
+  protocol: udp
+  server: 137.175.82.42
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 20
+- encryption: mlkem768x25519plus.native.0rtt.VzNAxQ9bhJLjyLquATLBmNijHUNbd90zaMbGAddJk18
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 32728
+  server: 3.134.185.6
+  tls: false
+  type: vless
+  udp: true
+  uuid: 08846206-e7c7-4c28-a464-df4b489c0167
+  ws-opts:
+    path: /ws
 - alpn:
   - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
+  client-fingerprint: unsafe
+  encryption: mlkem768x25519plus.native.0rtt.BgtF_DA7ib6acRDhahgcWsFmERWGlSvmGfXr6STzqQg
+  name: '🇺🇸 美国 | USA #5'
   network: ws
   port: 443
-  server: t2.w-8.de5.net
-  servername: t2.w-8.de5.net
+  server: 188.114.98.0
+  servername: d3w.ircloud.space
   tls: true
   type: vless
   udp: true
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+  uuid: a44962fc-2ff3-43a8-b91c-ef9e24043c86
   ws-opts:
     headers:
-      Host: t2.w-8.de5.net
-    path: /cAZEFdwMKxCQ5Ururch94
-- auth: NJpH2C2BFTiRi56XH3yc-OMc
+      Host: d3w.ircloud.space
+    path: /wss
+- name: 🇺🇸 美国 | USA 8
+  password: afacef5b14b6e315f63a996d
+  port: 8443
+  server: 72.249.200.68
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- client-fingerprint: firefox
+  name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 443
+  server: ustv.hkdsync.com
+  servername: us-dl1.fileuscloud.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  ws-opts:
+    headers:
+      Host: us-dl1.fileuscloud.xyz
+    path: /uslag
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #7'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #8'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- client-fingerprint: ios
   name: '🇺🇸 美国 | USA #9'
-  password: NJpH2C2BFTiRi56XH3yc-OMc
-  port: 443
-  server: starlink-fus2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #10'
-  network: xhttp
-  port: 443
-  server: g1.c0-8.ccwu.cc
-  servername: g1.c0-8.ccwu.cc
+  network: ws
+  port: 2053
+  server: ustv.hkdsync.com
+  servername: us-dl3.fileuscloud.xyz
   tls: true
   type: vless
   udp: true
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  xhttp-opts:
-    host: g1.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- auth: eBYW7IVJq8xjvu-e5uajfe3w
-  name: '🇺🇸 美国 | USA #12'
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  port: 443
-  server: starlink-fus4.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇺🇸 美国 | USA #13'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-fus7.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  ws-opts:
+    headers:
+      Host: us-dl3.fileuscloud.xyz
+    path: /uslag
 - alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #14'
-  network: xhttp
-  port: 443
-  server: g1.c0-8.ccwu.cc
-  servername: g1.c0-8.ccwu.cc
-  tls: true
-  type: vless
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 13
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
   udp: true
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  xhttp-opts:
-    host: g1.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
-  name: '🇺🇸 美国 | USA #15'
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-fus3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #16'
-  network: xhttp
-  port: 443
-  server: r5.w-5.de5.net
-  servername: r5.w-5.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64911c54-3cac-42ba-9b7d-9627941790d6
-  xhttp-opts:
-    host: r5.w-5.de5.net
-    mode: auto
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-- auth: eBYW7IVJq8xjvu-e5uajfe3w
-  name: '🇺🇸 美国 | USA #17'
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  port: 443
-  server: starlink-fus9.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: 2tGvJsF7BayQpvr071fYtIYo
-  name: '🇺🇸 美国 | USA #18'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-fus1.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: H0HtGAr01NqMADjEdV3NZg0k
-  name: '🇺🇸 美国 | USA #19'
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-fus3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇺🇸 美国 | USA #20'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-fus6.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: NJpH2C2BFTiRi56XH3yc-OMc
-  name: '🇺🇸 美国 | USA #21'
-  password: NJpH2C2BFTiRi56XH3yc-OMc
-  port: 443
-  server: starlink-fus7.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
+  up: 11
