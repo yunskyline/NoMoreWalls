@@ -1,33 +1,18 @@
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  network: grpc
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #4'
+  password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- alpn:
-  - http/1.1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  network: ws
-  port: 443
-  server: 18.173.205.64
-  servername: d2xs59pu74epaq.cloudfront.net
-  tls: true
-  type: vless
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2xs59pu74epaq.cloudfront.net
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -41,48 +26,36 @@ proxies:
   name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   network: grpc
   port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  network: grpc
-  port: 443
   server: 179.254.166.8
   servername: rankbackoff.cleanfoodshop.org
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - client-fingerprint: chrome
   name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  network: ws
-  port: 2096
-  server: 104.18.40.114
-  servername: iok990.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
   port: 443
   server: 216.106.187.170
   servername: kuruish.org
   tls: true
   type: vless
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1625...
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1625... #1'
+  password: SWBJ2eOCrLJkAAA
   port: 443
-  server: 34.241.13.130
+  server: 136.176.66.193
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1602...
@@ -96,13 +69,8 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
-  type: ss
-- name: '🇩🇪 德国 | DEU #3'
+- name: '🇩🇪 德国 | DEU #6'
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -123,53 +91,34 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de5.v1
-  name: 🇩🇪 德国 | DEU
-  network: grpc
-  port: 443
-  server: cobblestone.merlano.monster
-  servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.95.41
-  type: ss
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
-  http-opts:
-    headers:
-      Host:
-      - ajax.googleapis.com
-    method: GET
-    path:
-    - /
-  name: '🇩🇪 德国 | DEU #4'
-  network: http
-  port: 8880
-  server: swe4.mlbaz.ir
+- encryption: mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws
+  name: '🇩🇪 德国 | DEU #5'
+  network: tcp
+  port: 49345
+  server: 86.54.42.183
   tls: false
   type: vless
   udp: true
-  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #1'
-  network: grpc
+  uuid: 553479fc-6eef-463c-af8d-fb988324c4b7
+  ws-opts:
+    path: /
+- name: 🇩🇪 德国 | DEU 7
+  password: 2dede7dc-3b34-4fcb-a52a-92771fb01ce8
+  port: 49993
+  server: jpaws.5560721.xyz
+  skip-cert-verify: true
+  sni: dean.5560721.xyz
+  type: anytls
+  udp: true
+- auth: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  name: '🇩🇪 德国 | DEU #7'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
-  server: cobblestone.merlano.monster
-  servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  server: 31.58.118.183
+  skip-cert-verify: true
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443
