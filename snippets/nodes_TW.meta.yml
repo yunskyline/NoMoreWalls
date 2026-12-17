@@ -12,12 +12,6 @@ proxies:
     headers:
       Host: senflarelink-node-p46avr.pages.dev
     path: /
-- cipher: aes-256-gcm
-  name: 🇹🇼[www.v2nodes.com] ss-TW-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  type: ss
 - client-fingerprint: chrome
   name: 🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
@@ -57,8 +51,8 @@ proxies:
   cipher: auto
   client-fingerprint: chrome
   name: 🇹🇼 台湾4|@ripaojiedian
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -69,28 +63,9 @@ proxies:
   cipher: auto
   name: 台湾4|@ripaojiedian
   network: tcp
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼 🇨🇳 台湾 | TWN
-  port: 11371
-  server: 136.176.200.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  network: tcp
-  port: 11371
-  server: 136.176.200.15
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

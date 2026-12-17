@@ -1,10 +1,4 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 🇹🇼[www.v2nodes.com] ss-TW-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  type: ss
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -18,8 +12,8 @@ proxies:
   cipher: auto
   client-fingerprint: chrome
   name: 🇹🇼 台湾4|@ripaojiedian
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -30,28 +24,9 @@ proxies:
   cipher: auto
   name: 台湾4|@ripaojiedian
   network: tcp
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼 🇨🇳 台湾 | TWN
-  port: 11371
-  server: 136.176.200.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  network: tcp
-  port: 11371
-  server: 136.176.200.15
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
