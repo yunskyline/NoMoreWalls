@@ -9,7 +9,7 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
   network: ws
   port: 2052
   server: 104.18.109.147
@@ -20,31 +20,7 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
     path: /Telegram-XV2ry2?ed=2048
-- name: '🇸🇬[www.v2nodes.com] vless-SG #1'
-  network: ws
-  port: 8080
-  server: www.gov.se
-  servername: www.gov.se
-  tls: false
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-- name: '🏳[www.v2nodes.com] vless- #2'
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 2096
   server: 104.26.14.111
@@ -80,7 +56,7 @@ proxies:
   port: 19999
   server: 149.88.107.47
   type: ss
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
