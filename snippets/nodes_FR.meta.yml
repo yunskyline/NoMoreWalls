@@ -1,4 +1,16 @@
 proxies:
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -22,6 +34,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.144
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.210
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
@@ -77,30 +95,81 @@ proxies:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '20'
-  name: 🇫🇷FR_1|1.2MB/s
+  name: 🇫🇷FR_1|1.0MB/s
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇫🇷FR_2|2.3MB/s
-  network: ws
-  port: 443
-  server: 194.76.146.25
-  servername: app-base-njw3ky.pages.dev
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_2|1.6MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_3|1.0MB/s
+  password: dongtaiwang.com
+  port: 36699
+  server: 163.172.117.163
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- client-fingerprint: firefox
+  name: 🇫🇷FR_4|1.3MB/s
+  network: xhttp
+  port: 30001
+  server: 213.152.171.12
+  servername: mama7a.baklajann.ru
   tls: true
   type: vless
   udp: true
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.87 Safari/537.36
-    path: /ws?ip=194.76.146.25:443fp=chrome
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
   xudp: true
+- client-fingerprint: firefox
+  name: 🇫🇷FR_5|1.0MB/s
+  network: xhttp
+  port: 30004
+  server: 188.95.52.5
+  servername: mama6a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇫🇷 法国 | FRA #2'
+  network: xhttp
+  port: 30001
+  server: 213.152.171.12
+  servername: mama7a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
+    path: /
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
