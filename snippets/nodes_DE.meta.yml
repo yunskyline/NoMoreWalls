@@ -1,210 +1,169 @@
 proxies:
 - cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.108
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.135
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.81
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.18
   type: ss
+- name: '🇯🇵 日本 | JPN #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_1|1.8MB/s
+  name: 🇩🇪 德国 | DEU
   port: 1270
-  server: 151.242.31.179
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_2|3.5MB/s
-  port: 11371
-  server: 64.204.147.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_3|2.5MB/s
-  port: 1270
-  server: 151.242.31.53
+  server: 82.153.62.180
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_4|3.7MB/s
-  network: xhttp
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #5'
+  password: zaxlN1r9M2C7orMlk2IMYXBsDmhA7wD5z3SGSTMvO70=
   port: 443
-  server: rsvnor.oi6nyeiv51.h1cloud.lol
-  servername: rsvnor.oi6nyeiv51.h1cloud.lol
-  tls: true
-  type: vless
+  server: 54.195.146.215
+  type: ss
   udp: true
-  uuid: ac070cea-12f5-418b-8f13-c373835f83f0
-  xhttp-opts:
-    host: rsvnor.oi6nyeiv51.h1cloud.lol
-    mode: packet-up
-    path: /api/v1/bs188248/sync/
-    reuse-settings:
-      c-max-reuse-times: 36-96
-      h-keep-alive-period: 15
-      h-max-request-times: 320-640
-      h-max-reusable-secs: 720-1800
-      max-concurrency: '0'
-      max-connections: '8'
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 15
-    uplink-chunk-size: 4096
-    uplink-data-key: X-Media-Chunk
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 96-1040
-    x-padding-header: X-Media-Token
-    x-padding-key: _t
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: queryInHeader
-  xudp: true
-- client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
-  name: 🇩🇪DE_7|1.1MB/s
-  network: ws
-  port: 443
-  server: bsay.de
-  servername: bsay.de
-  tls: true
-  type: vless
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 8
+  port: 4443
+  server: 57.131.151.126
+  skip-cert-verify: true
+  tls: false
+  type: vmess
   udp: true
-  uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
-  ws-opts:
-    headers:
-      Host: botw.ircloud.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /ss
-  xudp: true
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.99
+  type: ss
+  udp: true
 - alpn:
   - h2
-  client-fingerprint: ios
-  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: 🇩🇪DE_8|1.1MB/s
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #11'
   network: xhttp
-  port: 443
-  server: fastly2.mobilekiyani.ir
-  servername: cdn.akamai.steamstatic.com
+  port: 8443
+  server: fi2.relayhub.icu
+  servername: fi2.relayhub.icu
   tls: true
   type: vless
   udp: true
-  uuid: ff0c673b-fffc-4c11-bfbb-76c17ae8b5f6
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
   xhttp-opts:
-    host: gage.global.ssl.fastly.net
+    host: fi2.relayhub.icu
+    mode: packet-up
+    path: /connect
+- name: 🇩🇪 德国 | DEU 12
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #12'
+  network: xhttp
+  port: 8444
+  server: 45.89.107.189
+  servername: fi-233-d49w.tunel-to-russia.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 559d806f-8143-441f-b785-ae61898ce88b
+  xhttp-opts:
+    host: fi-233-d49w.tunel-to-russia.site
     mode: auto
-    path: /
-  xudp: true
-- alterId: '0'
+    path: /xh
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #14'
+  password: Ox0HdAq19TfZ/1hQnclFSTgdhtx96ymweZRlx08PvVE=
+  port: 443
+  server: 108.129.85.38
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #15'
+  network: xhttp
+  port: 8443
+  server: fi1.relaysurf.icu
+  servername: fi1.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  xhttp-opts:
+    host: fi1.relaysurf.icu
+    mode: packet-up
+    path: /connect
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #16'
+  password: ZqhAFsYph4sdeGg-HlbVrA
+  port: 2066
+  server: 5.222.151.52
+  type: ss
+  udp: true
+- alterId: 0
   cipher: auto
-  name: 🇩🇪DE_9|1.9MB/s
+  name: '🇩🇪 德国 | DEU #1'
   network: tcp
   port: 1270
-  server: 64.204.147.197
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  server: 82.153.62.180
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇩🇪DE_10|3.5MB/s
-  network: tcp
-  port: 11371
-  server: 151.242.31.141
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_18|1.0MB/s
+  name: '🇩🇪 德国 | DEU #8'
   network: tcp
-  port: 11371
-  server: 151.242.31.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+  port: 4443
+  server: 57.131.151.126
+  tls: false
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_12|3.6MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.81
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_13|2.4MB/s
-  port: 11371
-  server: 64.204.147.249
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_14|1.3MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.18
-  type: ss
-- name: 🇩🇪DE_15|3.6MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -213,126 +172,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: qq
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 67h2o3erm0t9imsj
-  name: 🇩🇪 德国 | DEU
-  network: grpc
-  port: 443
-  server: 187.55.160.223
-  servername: thistle-reach.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
-- encryption: mlkem768x25519plus.native.0rtt.ZLVeuMhnwItZYyfnhekxRamAfj2RB1rm4o3zD1bz-D8
-  name: 🇩🇪 德国 | DEU 4
-  network: ws
-  port: 2052
-  server: img.tworiverssoftware.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: domainpunch.com
-    path: /
-- encryption: mlkem768x25519plus.native.0rtt.5KN6aou956FeA6iEHSX1zYgtzrU9Et_CuQ1aquSdoyM
-  name: 🇩🇪 德国 | DEU 5
-  network: xhttp
-  port: 2086
-  server: img.tworiverssoftware.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-  xhttp-opts:
-    host: cloud2.stoewer.me
-    mode: auto
-    path: /
-    x-padding-bytes: 100-1000
-- client-fingerprint: qq
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: yjeyys0xs3d98qcd
-  name: 🇩🇪 德国 | DEU 9
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  server: 187.55.160.57
-  servername: dune-vale.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #8'
-  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
-  port: 443
-  server: 108.133.99.62
-  type: ss
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt._Zo03aaONr2LOzZ6t2shWuu_gFbn8-sS5Xeyb7pXYAY
-  name: 🇩🇪 德国 | DEU 11
-  network: ws
-  port: 2095
-  server: img.tworiverssoftware.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: zhiyoupacking.com
-    path: /
-    v2ray-http-upgrade: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 12
-  port: 1270
-  server: 64.204.147.71
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #1'
-  network: grpc
-  port: 443
-  server: 187.55.160.223
-  servername: thistle-reach.cdn.cachefleet.com
-  tls: true
-  type: vless
-  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
-- client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #7'
-  network: grpc
-  port: 443
-  server: 187.55.160.57
-  servername: dune-vale.cdn.cachefleet.com
-  tls: true
-  type: vless
-  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #9'
-  network: tcp
-  port: 1270
-  server: 64.204.147.71
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
