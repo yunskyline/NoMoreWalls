@@ -26,28 +26,32 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 香港|@ripaojiedian
-  network: tcp
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 36778
-  server: 177.2.20.83
+- client-fingerprint: chrome
+  name: 🇭🇰HK_2|5.9MB/s
+  password: f3153267-c42e-44fc-ae94-b625701af006
+  port: 35754
+  server: 177.2.20.245
   skip-cert-verify: true
   sni: www.lamer.com
-  type: trojan
+  type: anytls
   udp: true
-- auth: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  name: '🇭🇰 香港 | HKG #1'
+- down: ''
+  fingerprint: ''
+  name: 🇭🇰HK_1|2.2MB/s
+  obfs: ''
+  obfs-password: ''
   password: 0c89122e-8757-4e76-bae2-c3b47d581b53
   port: 8443
   server: 204.115.18.151
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: hk01.static-s3.org
-  tls: false
   type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: '🇭🇰 香港 | HKG #2'
-  password: d14d034b-7f14-4050-84a5-6781e0852f50
-  port: 35556
-  server: hiking.vaelor.world
-  type: ss
+  up: ''
+- name: 🇭🇰 香港 | HKG
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
   udp: true

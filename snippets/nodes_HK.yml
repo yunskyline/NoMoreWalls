@@ -17,19 +17,3 @@ proxies:
   port: 10612
   server: 47.242.116.137
   type: ss
-- name: 香港|@ripaojiedian
-  network: tcp
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 36778
-  server: 177.2.20.83
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: trojan
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇭🇰 香港 | HKG #2'
-  password: d14d034b-7f14-4050-84a5-6781e0852f50
-  port: 35556
-  server: hiking.vaelor.world
-  type: ss
-  udp: true
