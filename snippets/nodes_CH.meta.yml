@@ -1,4 +1,10 @@
 proxies:
+- name: 🇨🇭[www.v2nodes.com] vless-CH-1...
+  port: 52014
+  server: 178.83.209.106
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -83,15 +89,3 @@ proxies:
   port: 19999
   server: 79.127.184.75
   type: ss
-- name: 🇨🇭CH_1|2.9MB/s
-  port: 9443
-  server: 146.70.126.50
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇨🇭CH_2|1.7MB/s
-  port: 443
-  server: 31.7.62.50
-  skip-cert-verify: true
-  tls: true
-  type: http

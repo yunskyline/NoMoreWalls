@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇬[www.v2nodes.com] vless-SG
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
   network: ws
   port: 443
   server: www.getlucky.com
@@ -11,7 +11,7 @@ proxies:
     headers:
       Host: vp60.cc.cd
     path: /Telegram🇨🇳+@WangCai2fp=chrome
-- name: '🏳[www.v2nodes.com] vless- #1'
+- name: 🏳[www.v2nodes.com] vless-
   network: ws
   port: 2052
   server: 104.18.109.147
@@ -22,19 +22,18 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
     path: /Telegram-XV2ry2?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG #2'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
   network: ws
-  port: 443
-  server: www.getlucky.com
-  servername: vp60.cc.cd
-  tls: true
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
   type: vless
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   ws-opts:
     headers:
-      Host: vp60.cc.cd
-    path: /Telegram🇨🇳+@WangCai2
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -159,24 +158,19 @@ proxies:
   tls: false
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
-  port: 52014
-  server: 149.88.106.72
+- encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-4...
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
   tls: false
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #10'
-  network: ws
-  port: 443
-  server: 104.19.0.1
-  servername: orc.a56.me
-  tls: true
-  type: vless
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
   ws-opts:
     headers:
-      Host: orc.a56.me
-    path: /cdnws
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
 - cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -201,7 +195,7 @@ proxies:
   port: 19999
   server: 149.88.107.47
   type: ss
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -225,77 +219,62 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇸🇬SG_2|1.6MB/s
+  name: 🇸🇬 新加坡2|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '新加坡|@ripaojiedian #1'
-  network: tcp
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇸🇬SG_1|1.7MB/s
-  password: f90461e2-72e5-475c-8271-0b87d98697ae
-  port: 41000
-  server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
-  transport: TCP
-  type: mieru
-  username: f90461e2-72e5-475c-8271-0b87d98697ae
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 新加坡 | SGP
-  port: 1270
-  server: 91.124.168.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
+- name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  port: 8443
+  server: 138.2.100.146
+  tls: false
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
+  uuid: 4e45bb9e-df5c-430d-8204-d43b12ae528a
+  ws-opts:
+    headers:
+      Host: 138.2.100.146
+    path: /
+- name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  port: 443
+  server: 158.178.233.216
+  tls: false
+  type: vless
+  udp: true
+  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
+  ws-opts:
+    headers:
+      Host: 158.178.233.216
+    path: /
+- alpn:
+  - h2
+  client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.18
-  type: ss
+  network: tcp
+  port: 443
+  server: specialforces.asia
+  servername: m.zoom.us
+  tls: true
+  type: vless
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 新加坡 | SGP 4
-  port: 1270
-  server: 91.124.168.17
-  servername: xmfhlpy.com
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  ws-opts:
+    headers:
+      Host: specialforces.asia
+    path: /
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #5'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.251.208.165
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇸🇬 新加坡 | SGP #1'
-  network: tcp
-  port: 1270
-  server: 91.124.168.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇸🇬 新加坡 | SGP #4'
-  network: tcp
-  port: 1270
-  server: 91.124.168.17
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
