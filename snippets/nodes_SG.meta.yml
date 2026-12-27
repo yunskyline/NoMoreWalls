@@ -1,17 +1,5 @@
 proxies:
-- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
-  network: ws
-  port: 443
-  server: www.getlucky.com
-  servername: vp60.cc.cd
-  tls: true
-  type: vless
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp60.cc.cd
-    path: /Telegram🇨🇳+@WangCai2fp=chrome
-- name: 🏳[www.v2nodes.com] vless-
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 2052
   server: 104.18.109.147
@@ -35,9 +23,19 @@ proxies:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
 - alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  port: 443
+  server: specialforces.asia
+  servername: m.zoom.us
+  tls: true
+  type: vless
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+- alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   network: ws
   port: 443
   server: cu.877774.xyz
@@ -52,7 +50,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
   port: 443
   server: 172.64.150.17
@@ -67,7 +65,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   network: ws
   port: 443
   server: 172.66.0.172
@@ -82,7 +80,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   network: ws
   port: 443
   server: icook.hk
@@ -97,7 +95,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
   network: ws
   port: 443
   server: 104.18.37.154
@@ -110,7 +108,7 @@ proxies:
       Host: xx.jimobenpao.com
     path: /
 - client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   network: ws
   port: 443
   server: www.garmin.com
@@ -125,7 +123,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #8'
   network: ws
   port: 443
   server: www.hltv.org
@@ -140,7 +138,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
   network: ws
   port: 443
   server: 162.159.153.209
@@ -152,12 +150,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #8'
-  port: 23576
-  server: 62.210.91.10
-  tls: false
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - encryption: none
   name: 🇸🇬[www.v2nodes.com] vless-SG-4...
   network: ws
@@ -171,6 +163,18 @@ proxies:
     headers:
       Host: xstack.mahanfixe.workers.dev
     path: /xiron
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
+  network: ws
+  port: 443
+  server: www.getlucky.com
+  servername: vp60.cc.cd
+  tls: true
+  type: vless
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp60.cc.cd
+    path: /Telegram🇨🇳+@WangCai2fp=chrome
 - cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -225,56 +229,20 @@ proxies:
   server: 91.124.168.9
   type: ss
   udp: true
-- name: '🇸🇬 新加坡 | SGP #1'
-  network: ws
-  port: 8443
-  server: 138.2.100.146
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4e45bb9e-df5c-430d-8204-d43b12ae528a
-  ws-opts:
-    headers:
-      Host: 138.2.100.146
-    path: /
-- name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
+- name: SG_speednode_0149
   port: 443
-  server: 158.178.233.216
-  tls: false
-  type: vless
-  udp: true
-  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
-  ws-opts:
-    headers:
-      Host: 158.178.233.216
-    path: /
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #3'
-  network: tcp
-  port: 443
-  server: specialforces.asia
-  servername: m.zoom.us
-  tls: true
-  type: vless
-  udp: true
-  uuid: ced310d4-b55a-484a-a048-7d5151347c55
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-    path: /
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #5'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.251.208.165
+  server: 154.26.138.216
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -366,13 +334,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0139
   port: 443
   server: 154.26.138.186
@@ -432,13 +393,6 @@ proxies:
 - name: SG_speednode_0147
   port: 443
   server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
