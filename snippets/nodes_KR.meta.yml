@@ -9,11 +9,19 @@ proxies:
   ws-opts:
     path: /
 - client-fingerprint: random
-  name: 🇰🇷 韩国|@ripaojiedian
+  name: 🇰🇷 韩国 | KOR
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
   port: 36779
-  server: 177.2.20.245
+  server: 177.2.20.241
   skip-cert-verify: true
   sni: www.lamer.com
+  type: anytls
+  udp: true
+- name: 🇰🇷KR_1|5.4MB/s
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 56778
+  server: 177.0.139.170
+  skip-cert-verify: true
+  sni: www.lamer.com.jp
   type: anytls
   udp: true
