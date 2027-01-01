@@ -96,25 +96,25 @@ proxies:
   server: 130.49.189.158
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
+  name: 🏳[www.v2nodes.com] ss-
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   port: 8388
   server: 152.53.1.57
   type: ss
 - cipher: aes-256-gcm
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.18.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  name: '🏳[www.v2nodes.com] ss- #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.18.209
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: 🇧🇪[www.v2nodes.com] ss-BE-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.191.111.29
@@ -168,7 +168,7 @@ proxies:
   server: 178.93.212.72
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  name: '🏳[www.v2nodes.com] ss- #2'
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185
@@ -192,13 +192,13 @@ proxies:
   server: 82.153.233.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.213.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.81
@@ -210,7 +210,7 @@ proxies:
   server: 152.233.16.130
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
+  name: '🏳[www.v2nodes.com] ss- #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.20.235
@@ -222,16 +222,28 @@ proxies:
   server: 95.177.109.35
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  name: '🏳[www.v2nodes.com] ss- #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.99
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
   type: ss
 - cipher: aes-256-gcm
   name: 🇪🇪[www.v2nodes.com] ss-EE-1626...
@@ -246,7 +258,7 @@ proxies:
   server: 93.177.115.72
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #2'
+  name: '🏳[www.v2nodes.com] ss- #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.99
@@ -288,19 +300,25 @@ proxies:
   server: 108.181.121.170
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  port: 40647
-  server: 213.176.92.148
+  name: '🇫🇷 法国 | FRA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.134.243
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.99
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
   password: rvwD6ST56X0IqCVxinkkz7
   port: 22
   server: 54.36.209.221
@@ -342,31 +360,31 @@ proxies:
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  name: '🏳[www.v2nodes.com] ss- #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  name: '🏳[www.v2nodes.com] ss- #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -408,7 +426,7 @@ proxies:
   server: 149.7.16.66
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  name: '🏳[www.v2nodes.com] ss- #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.64
@@ -420,10 +438,16 @@ proxies:
   server: 38.114.120.191
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  name: '🏳[www.v2nodes.com] ss- #10'
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
   name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
@@ -450,19 +474,19 @@ proxies:
   server: 158.173.199.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #4'
+  name: '🇮🇸[www.v2nodes.com] ss-IS-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 45.133.192.254
   type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1625...
+  name: '🏳[www.v2nodes.com] ss- #11'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.101
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1625... #1'
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.119
@@ -480,12 +504,6 @@ proxies:
   server: 202.50.253.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.56
-  type: ss
-- cipher: aes-256-gcm
   name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
   password: '123456'
   port: 5555
@@ -498,55 +516,55 @@ proxies:
   server: 8.209.245.25
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #5'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   password: '123456'
   port: 5555
   server: 8.216.16.102
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
   password: '123456'
   port: 5555
   server: 8.216.9.151
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   password: '123456'
   port: 5555
   server: 8.216.18.167
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   password: '123456'
   port: 5555
   server: 8.216.14.14
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
   password: '123456'
   port: 5555
   server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   password: '123456'
   port: 5555
   server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
   password: '123456'
   port: 5555
   server: 8.216.18.189
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   password: '123456'
   port: 5555
   server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  name: '🏳[www.v2nodes.com] ss- #12'
   password: '123456'
   port: 5555
   server: 8.216.15.30
@@ -611,12 +629,6 @@ proxies:
   port: 5555
   server: 8.209.249.190
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
 - cipher: aes-256-gcm
   name: 🇱🇰[www.v2nodes.com] ss-LK-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -630,7 +642,7 @@ proxies:
   server: 158.173.196.82
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #6'
+  name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.196.73
@@ -642,13 +654,13 @@ proxies:
   server: 152.233.3.33
   type: ss
 - cipher: aes-256-gcm
-  name: 🇳🇬[www.v2nodes.com] ss-NG-1627...
+  name: '🏳[www.v2nodes.com] ss- #13'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 31.57.98.9
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱 荷兰 | NLD #6'
+  name: 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
@@ -673,19 +685,13 @@ proxies:
   server: 89.222.112.197
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1625... #1'
-  password: JPYfzQ0QUt07C0YE9bKeQrV0onZqJopl
-  port: 1080
-  server: 213.176.16.147
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
+  name: '🏳[www.v2nodes.com] ss- #14'
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   port: 51628
   server: 156.67.120.205
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1564...
+  name: '🏳[www.v2nodes.com] ss- #15'
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
@@ -721,13 +727,13 @@ proxies:
   server: 82.38.31.203
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
+  name: '🏳[www.v2nodes.com] ss- #16'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 193.29.139.198
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.213
@@ -769,7 +775,7 @@ proxies:
   server: 178.95.224.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇵🇹[www.v2nodes.com] ss-PT-1625...
+  name: '🏳[www.v2nodes.com] ss- #17'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.231.233.146
@@ -781,13 +787,13 @@ proxies:
   server: 151.247.88.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  name: '🏳[www.v2nodes.com] ss- #18'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.27
@@ -823,37 +829,37 @@ proxies:
   server: 149.88.107.47
   type: ss
 - cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1627...
+  name: '🏳[www.v2nodes.com] ss- #19'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.88.63.29
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  name: 🇺🇸[www.v2nodes.com] ss-US-1627...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.116.173.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #2'
+  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.116.173.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #3'
+  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.108.41.72
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
+  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.106.176.112
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #5'
+  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.208.49.18
@@ -883,11 +889,25 @@ proxies:
   server: 123.31.38.177
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  name: '🏳[www.v2nodes.com] ss- #20'
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: 🇧🇪[www.v2nodes.com] trojan-BE-...
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
@@ -902,7 +922,7 @@ proxies:
     path: /
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
+  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -919,19 +939,20 @@ proxies:
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: 🇹🇼 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
+- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  port: 55619
+  server: 152.175.12.244
   skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
+  sni: www.biliimg.com
   type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: /images
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - alterId: 0
   cipher: auto
   name: 美国4|@ripaojiedian
@@ -948,91 +969,247 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 台湾2|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 美国5|@ripaojiedian
   network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
-  server: zephyr-tw1.bpca2026.top
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
   skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   ws-opts:
     headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: '%2Fimages'
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_1|1.5MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.99
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|2.7MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: 8443
+  server: 171.22.114.64
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+- alterId: 0
+  cipher: auto
+  name: 🇳🇱NL_5|1.2MB/s
+  network: tcp
+  port: 11371
+  server: 95.155.131.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_27|4.0MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: 443
+  server: 216.167.38.175
+  skip-cert-verify: false
+  sni: 216-167-38-175.sslip.io
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸 西班牙 | ESP
+  port: 1270
+  server: 151.247.78.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA
+  port: 1270
+  server: 38.109.228.106
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA 2
+  port: 1270
+  server: 79.127.134.243
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-128-gcm
+  name: '🇯🇵 日本 | JPN #3'
+  password: hujqk3mw215gsiodv849
+  port: 7360
+  server: 47.103.146.126
   type: ss
   udp: true
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 7
-  port: 443
-  server: 188.40.20.154
+  name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  port: 8443
+  server: sg2.spread-dev.com
+  servername: sg2.spread-dev.com
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
-- name: '🇭🇰 香港 | HKG #3'
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  ws-opts:
+    headers:
+      Host: sg2.spread-dev.com
+    path: /a596c1dbbd730/
+- cipher: chacha20-ietf-poly1305
+  name: '🇺🇸 美国 | USA #2'
+  password: FNuzbnTqlBbkSstQ
+  port: 8388
+  server: 216.36.88.149
+  type: ss
   udp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 443
+  server: 104.18.86.131
+  servername: rn.cc1209.sryze.cc
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  ws-opts:
+    headers:
+      Host: rn.cc1209.sryze.cc
+    path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA
-  port: 11371
-  server: 202.50.253.60
+  name: 🇺🇸 美国 | USA 11
+  port: 1270
+  server: 38.91.100.217
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 2
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
+  name: '🇺🇸 美国 | USA #8'
+  network: ws
+  port: 443
+  server: 35.78.243.103
+  servername: rn.cc1209.sryze.cc
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  ws-opts:
+    headers:
+      Host: rn.cc1209.sryze.cc
+    path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 443
-  server: 188.40.20.154
-  tls: false
-  type: vmess
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
-- alterId: 0
-  cipher: auto
-  name: '🇮🇹 意大利 | ITA #1'
-  network: tcp
+  name: 🇺🇸 美国 | USA 15
   port: 11371
-  server: 202.50.253.60
+  server: 45.43.192.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #14'
+  network: ws
+  port: 443
+  server: 104.19.60.16
+  servername: rn.cc1209.sryze.cc
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  ws-opts:
+    headers:
+      Host: rn.cc1209.sryze.cc
+    path: /vmess-argo
+- cipher: chacha20-ietf-poly1305
+  name: '🇺🇸 美国 | USA #17'
+  password: cr1kkjm8xvfZ9sIt
+  port: 8388
+  server: 216.36.88.136
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇪🇸 西班牙 | ESP #1'
+  network: tcp
+  port: 1270
+  server: 151.247.78.17
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇮🇹 意大利 | ITA #2'
+  name: '🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 1270
+  server: 38.109.228.106
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #2'
+  network: tcp
+  port: 1270
+  server: 79.127.134.243
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #7'
+  network: tcp
+  port: 1270
+  server: 38.91.100.217
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #10'
   network: tcp
   port: 11371
-  server: 202.50.253.87
+  server: 45.43.192.24
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
